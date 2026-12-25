@@ -2,12 +2,16 @@
 
 # AYANDEH`.`AI — Next-Generation AI Education OS & 3D Portfolio Ecosystem
 
-**Engineered & Directed by [Arshia Seyedjalili](https://github.com/arshiaseyedjalili) · *Iran's AI Boy (پسر هوش مصنوعی ایران)***
+**Co-Founded & Engineered by [Arshia Seyedjalili](https://github.com/arshiaseyedjalili) · *Iran's AI Boy***
+
+<p>
+  <strong>English</strong> &nbsp;|&nbsp; <a href="./README.fa.md"><strong>مستندات فارسی (Persian Documentation)</strong></a>
+</p>
 
 [![Live Platform](https://img.shields.io/badge/Live_Platform-ayandeh.boxd.sh-D71921?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ayandeh.boxd.sh/)
 [![3D Resume World](https://img.shields.io/badge/3D_Portfolio_World-Obsidian_Atelier-00B4D8?style=for-the-badge&logo=threedotjs&logoColor=white)](https://ayandeh.boxd.sh/resume/index.html)
 [![Aparat Channel](https://img.shields.io/badge/Aparat_Tutorials-@ayandeh__ai-ED145B?style=for-the-badge&logo=youtube&logoColor=white)](https://www.aparat.com/ayandeh_ai)
-[![Persian Docs](https://img.shields.io/badge/نسخه_فارسی-README.fa.md-10B981?style=for-the-badge)](./README.fa.md)
+[![HD Intro Release](https://img.shields.io/badge/Full_HD_Intro-v1.0.0_MP4-10B981?style=for-the-badge)](https://github.com/arshiaseyedjalili/Ayandeh.ai/releases/tag/v1.0.0)
 
 <br/>
 
@@ -125,19 +129,19 @@ Built on Three.js with custom GLSL shaders (**Neural Pulse Ground**, **Holograph
 
 ## 🎥 Official AI Tutorials by Arshia Seyedjalili on Aparat
 
-Watch Arshia Seyedjalili's free recorded workshops and seminars on the official **Ayandeh National AI Platform (`سامانه ملی آینده`)** Aparat channel:
+Watch Arshia Seyedjalili's free recorded workshops and seminars on the official **Ayandeh National AI Platform** Aparat channel:
 
 👉 **Official Channel:** [aparat.com/ayandeh_ai](https://www.aparat.com/ayandeh_ai)
 
-| # | Tutorial / Session Title | Duration | Link |
+| # | Workshop / Session Title | Duration | Link |
 |---|---|---|---|
-| 1 | **طراحی وب با هوش مصنوعی رایگان بدون کدنویسی** *(AI Web Design Without Coding — Full Workshop)* | `1:49:49` | [▶ Watch on Aparat](https://www.aparat.com/v/oqgaoka) |
-| 2 | **تبلیغات نوین با هوش مصنوعی — جلسه ۱** *(Modern AI Advertising w/ Dr. Leila Vesali & Eng. Arshia Seyedjalili — Part 1)* | `1:30:47` | [▶ Watch on Aparat](https://www.aparat.com/v/vpv91a8) |
-| 3 | **تبلیغات نوین با هوش مصنوعی — جلسه ۲** *(Modern AI Advertising — Part 2)* | `1:00:51` | [▶ Watch on Aparat](https://www.aparat.com/v/nvn33p6) |
-| 4 | **تبلیغات نوین با هوش مصنوعی — جلسه ۳** *(Modern AI Advertising — Part 3)* | `38:31` | [▶ Watch on Aparat](https://www.aparat.com/v/lbojv8y) |
-| 5 | **غرفه نوین هوش مصنوعی** *(Modern AI Exhibition Booth Showcase)* | `01:28` | [▶ Watch on Aparat](https://www.aparat.com/v/uvo8ve3) |
+| 1 | **Free No-Code AI Web Design — Full Practical Workshop** | `1:49:49` | [▶ Watch on Aparat](https://www.aparat.com/v/oqgaoka) |
+| 2 | **Modern AI Advertising (Dr. Leila Vesali & Eng. Arshia Seyedjalili) — Part 1** | `1:30:47` | [▶ Watch on Aparat](https://www.aparat.com/v/vpv91a8) |
+| 3 | **Modern AI Advertising (Dr. Leila Vesali & Eng. Arshia Seyedjalili) — Part 2** | `1:00:51` | [▶ Watch on Aparat](https://www.aparat.com/v/nvn33p6) |
+| 4 | **Modern AI Advertising (Dr. Leila Vesali & Eng. Arshia Seyedjalili) — Part 3** | `38:31` | [▶ Watch on Aparat](https://www.aparat.com/v/lbojv8y) |
+| 5 | **Modern AI Exhibition Booth Showcase** | `01:28` | [▶ Watch on Aparat](https://www.aparat.com/v/uvo8ve3) |
 
-📖 See the complete Persian & English curriculum guide in [docs/APARAT_TUTORIALS.md](./docs/APARAT_TUTORIALS.md).
+📖 For the full workshop syllabus, see [docs/APARAT_TUTORIALS.md](./docs/APARAT_TUTORIALS.md) (or [README.fa.md](./README.fa.md) for the Persian edition).
 
 ---
 
@@ -165,15 +169,16 @@ flowchart TB
 
 ---
 
-## 👤 About the Creator
+## 👤 About the Co-Founder & Creator
 
-**Arshia Seyedjalili (عرشیا سیدجلیلی)** — AI Specialist, Researcher, Educator & Founder of **Ayandeh.ai**, featured in national Iranian tech summits and media as **"Iran's AI Boy" (پسر هوش مصنوعی ایران)**.
+**Arshia Seyedjalili** — AI Engineer, Researcher, Educator, and **Co-Founder of Ayandeh.ai**, featured in national Iranian tech summits and Fars News Agency as **"Iran's AI Boy"**.
 
-### Related Open-Source Projects on GitHub
-- [**SynapseVec**](https://github.com/arshiaseyedjalili/SynapseVec) — High-performance vector search & semantic retrieval engine
-- [**IGP (International Gym Platform)**](https://github.com/arshiaseyedjalili/IGP) — Multimodal AI fitness & nutrition assistant (Vision, OCR, Voice, Memory Chat)
-- [**JsonicTrader**](https://github.com/arshiaseyedjalili/JsonicTrader) — Quantitative & algorithmic trading tools
-- [**PraChat.ai**](https://github.com/arshiaseyedjalili/PraChat.ai) — Intelligent conversational AI interface
+### Related Flagship Projects on GitHub
+- [**SynapseVec**](https://github.com/arshiaseyedjalili/SynapseVec) — Controllable 12D Mental-Space & Multi-Objective AI Recommendation Engine (`0.72ms` P95, `0.9889` NDCG@5)
+- [**JsonicTrader**](https://github.com/arshiaseyedjalili/JsonicTrader) — 4H Canonical Elliott Wave & Quantitative Crypto Scanner (Kotlin, C++17, Python, TypeScript)
+- [**SkinVec**](https://github.com/arshiaseyedjalili/SkinVec) — Multi-Spectral Edge-AI Dermatology Imaging & Google CellGemma Bridge (ISIC 2020 World Record)
+- [**CAMX · Extraction Masterpiece**](https://github.com/arshiaseyedjalili/Extraction-Masterpiece) — Class-Attentive Mixup & Dynamic Layer Freezing (`93.43%` Intel Image Classification World Record)
+- [**3D Interactive Portfolio**](https://arshiaseyedjalili.github.io/) — Live WebGL Obsidian Neural Atelier (`arshiaseyedjalili.github.io`)
 
 ---
 
