@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" role="img" aria-label="ayandeh-ai 2026 semantic architectural logotype">
+  <defs>
+    <linearGradient id="bg-ayandeh-ai" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#0E0E12"/>
+    </linearGradient>
+    <linearGradient id="gold-ayandeh-ai" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="48%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#92660A"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="240" fill="url(#bg-ayandeh-ai)"/>
+  
+  <g transform="translate(56, 60)">
+    
+        <!-- Solid architectural monolith square with optical corner chamfer -->
+        <path d="M 12 12 L 108 12 L 108 92 L 92 108 L 12 108 Z" fill="#F5F4F0"/>
+        <!-- Negative-space monumental A-archway slicing open the horizon -->
+        <path d="M 28 108 L 60 22 L 92 108 L 74 108 L 60 66 L 46 108 Z" fill="#09090B"/>
+        <!-- Perforated Dot-Matrix precision accents in upper flanks -->
+        <circle cx="26" cy="28" r="3.5" fill="#09090B"/>
+        <circle cx="38" cy="28" r="3.5" fill="#09090B"/>
+        <circle cx="26" cy="40" r="3.5" fill="#09090B"/>
+        <circle cx="94" cy="28" r="3.5" fill="#09090B"/>
+        <circle cx="82" cy="28" r="3.5" fill="#09090B"/>
+        <circle cx="94" cy="40" r="3.5" fill="#09090B"/>
+        <!-- Inner glowing crimson horizon crossbar + Emerald Mentor Apex -->
+        <polygon points="48,88 72,88 60,54" fill="#EF4444"/>
+        <circle cx="60" cy="36" r="6" fill="#10B981"/>
+        <circle cx="102" cy="102" r="7" fill="#EF4444"/>
+  </g>
+  <g transform="translate(216, 0)">
+    
+        <text x="0" y="128" fill="#F5F4F0" font-family="'Bricolage Grotesque', sans-serif" font-size="46" font-weight="700" letter-spacing="4">AYANDEH</text>
+        <circle cx="278" cy="122" r="6.5" fill="#EF4444"/>
+        <text x="294" y="128" fill="#EF4444" font-family="'Bricolage Grotesque', sans-serif" font-size="46" font-weight="600" letter-spacing="4">AI</text>
+        <!-- Emerald mentor dot accent above I -->
+        <circle cx="348" cy="84" r="3.5" fill="#10B981"/>
+        <line x1="0" y1="146" x2="420" y2="146" stroke="#F5F4F0" stroke-opacity="0.16" stroke-width="1"/>
+        <text x="0" y="170" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="10.5" letter-spacing="2">DOT-MATRIX EDUCATION OS · OBSIDIAN ATELIER</text>
+  </g>
+</svg>

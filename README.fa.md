@@ -2,6 +2,17 @@
 
 <div align="center">
 
+<!-- WATCHTOWER_2026_BRAND -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ayandeh-logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ayandeh-logo-light.svg" />
+  <img alt="Ayandeh.ai — 2026 Semantic Architectural Logotype" src="./assets/ayandeh-logo-dark.svg" width="540" />
+</picture>
+<br />
+<img src="./assets/ayandeh-hero-banner.jpg" width="100%" alt="Ayandeh.ai — Dot-Matrix AI Education OS & 3D Obsidian Neural Atelier" />
+<br />
+
+
 # AYANDEH`.`AI — زیست‌بوم نوین آموزش هوش مصنوعی، دسکتاپ تحت وب و رزومه سه‌بعدی
 
 **طراحی، معماری و توسعه توسط [عرشیا سیدجلیلی](https://github.com/arshiaseyedjalili) · *پسر هوش مصنوعی ایران***
